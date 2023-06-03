@@ -6,4 +6,4 @@
 : API 27 - 33
 
 # Structure
-- [How RecordService Survive (ko)]()
+- [How RecordService Survive (ko)](https://github.com/KimGyeongyeon/listen-poc-android/wiki/How-RecordService-Survive)
