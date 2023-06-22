@@ -1,10 +1,15 @@
 ## RecordService 생명 주기에 따른 동작
 
 ### onCreate
+- 외부에서 기기 정보에 대한 stateFlow를 받아온다.
+- state 변경에 따른 side effect를 정의한다.
 
 ### onBind
+- RecorderBinder()를 제공해서 bind를 시도하는 객체에게 자신을 참조할 수 있게 한다.
 
 ### onStart
+- 리턴값은 [START_STICKY](https://developer.android.com/reference/android/app/Service#START_STICKY)
+- recorder를 초기화하고 이를 통해 받은 오디오를 처리한다.
 
 ### onDestroy
 강제종료시 실행안됨
