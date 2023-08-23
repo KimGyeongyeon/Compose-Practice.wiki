@@ -8,4 +8,4 @@
 
 # Structure
 - [How RecordService Survive (ko)](https://github.com/KimGyeongyeon/listen-poc-android/wiki/How-RecordService-Survive)
-- Important data : Recording, Inference, Status
+- [Important data : Recording, Inference, Status (ko)](https://github.com/KimGyeongyeon/listen-poc-android/wiki/Important-data-:-Recording,-Inference,-Status)
