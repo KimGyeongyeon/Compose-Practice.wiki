@@ -2,7 +2,7 @@
 ### 생성
 `RecordService`가 Start 상태에 들어가면 onStartCommand 콜백에서 `RecordingUseCase.startRecording()`로 녹음을 시작하고, `RecordingUseCase.handleRecordingBuffer()`에서 ShortArray 형태의 오디오를 가공하기 시작한다.
 
-> 이때 만들어진 버퍼의 종료시간은 OS 시간 `(=Instant.now())` 으로 결정되고, startTime은 endTime에서 오디오 길이를 빼서 계산해낸다.
+> 이때 만들어진 버퍼의 종료시간은 **버퍼가 방출된 당시의 OS 시간**으로 결정되고, startTime은 endTime에서 오디오 길이를 빼서 계산해낸다.
 
 audioProcessingState의 isRecordingNeeded 속성이 true 라면 아래 메서드에게 오디오 조각을 넘긴다.
 
