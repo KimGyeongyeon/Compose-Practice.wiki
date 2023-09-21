@@ -3,7 +3,7 @@
 `RecordService`가 Start 상태에 들어가면 onStartCommand 콜백에서 `RecordingUseCase.startRecording()`로 녹음을 시작하고, `RecordingUseCase.handleRecordingBuffer()`에서 ShortArray 형태의 오디오를 가공하기 시작한다.
 
 audioProcessingState의 isRecordingNeeded 속성이 true 라면 아래 메서드에게 오디오 조각을 넘긴다.
-``Kotlin
+```Kotlin
 RecordingRepositoryImpl.accumulateRecordings(
         recording: Recording,
         sliceTimeInMin: Int,
