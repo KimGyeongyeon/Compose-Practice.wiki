@@ -3,13 +3,15 @@
 `RecordService`가 Start 상태에 들어가면 onStartCommand 콜백에서 `RecordingUseCase.startRecording()`로 녹음을 시작하고, `RecordingUseCase.handleRecordingBuffer()`에서 ShortArray 형태의 오디오를 가공하기 시작한다.
 
 audioProcessingState의 isRecordingNeeded 속성이 true 라면 아래 메서드에게 오디오 조각을 넘긴다.
-```Kotlin
+
+``` kotlin
 RecordingRepositoryImpl.accumulateRecordings(
         recording: Recording,
         sliceTimeInMin: Int,
         config: RecordConfig
     ): Recording?
 ```
+
 이는 내부에 지금까지 받은 오디오 조각을 하나의 큰 배열로 합쳐서 가지고 있다가, sliceTime에 맞는 길이가 되면 전체 오디오 배열을 시작시간, 종료시간과 함께 Recording 객체 형태로 반환한다.
 
 ### 전송
