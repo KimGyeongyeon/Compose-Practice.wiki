@@ -1,5 +1,6 @@
 ## listen-poc-android wiki
-Android 기기에서 얻은 음원을 on-device 방식으로 분석하고 서버에 보고하는 앱
+Android 기기에서 얻은 음원을 on-device 방식으로 분석하고 서버에 보고하는 앱.
+MVVM 지향
 
 # Introduction
 - [Feature list (ko)](https://app.nuclino.com/Deeply/Dev/Listen-AI-for-Android-Feature-list-c84267d1-d600-46fa-92e8-5edaa7475207)
