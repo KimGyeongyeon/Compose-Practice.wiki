@@ -43,3 +43,4 @@ RecordService는 Intent에 세가지 Extra data를 필요로 한다.
 몇 분 간격으로 디바이스 상태(온도, wifi 연결, 충전 상태 등)를 서버로 전송할지에 대한 정보이다.
 
 ## 관련 이슈
+- [Android 11](https://developer.android.com/about/versions/11/privacy/foreground-services?hl=ko) 이상부터 민감권한을 가지는 서비스의 백그라운드 -> 포그라운드 전환에 제한이 생겼다.
